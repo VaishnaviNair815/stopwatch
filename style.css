@@ -1,0 +1,98 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* { box-sizing: border-box; }
+html,body { height: 100%; margin: 0; }
+
+body{
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 10% 20%, #ffd1dc, transparent 20%),
+              radial-gradient(circle at 90% 80%, #c6f6d5, transparent 20%),
+              linear-gradient(135deg, #ffecd2 0%, #fcb69f 50%, #a1c4fd 100%);
+  height: 100vh;
+  padding: 20px;
+}
+
+.stopwatch{
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85));
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(16,24,40,0.12);
+  padding: 28px 36px;
+  width: 360px;
+  text-align: center;
+}
+
+.stopwatch h1 {
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  color: #2a2a2a;
+  font-size: 1.4rem;
+}
+
+.time {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #101828;
+  margin-bottom: 18px;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.start {
+  background: linear-gradient(90deg,#00c853,#64dd17);
+  color: #04280f;
+}
+.pause {
+  background: linear-gradient(90deg,#ffb74d,#ff8a65);
+  color: #341b00;
+}
+.reset {
+  background: linear-gradient(90deg,#ff5252,#ff1744);
+  color: #fff;
+}
+
+.btn:active { transform: translateY(1px) scale(.995); }
+.btn:hover { box-shadow: 0 10px 22px rgba(16,24,40,0.12); }
+
+.laps { 
+  margin-top: 12px;
+  max-height: 120px;
+  overflow-y: auto;
+  text-align: left;
+  font-size: 0.92rem;
+  color: #2b2b2b;
+  padding-top: 6px;
+}
+.laps .lap {
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(37,37,37,0.03);
+  margin-bottom: 6px;
+  display:flex;
+  justify-content:space-between;
+}

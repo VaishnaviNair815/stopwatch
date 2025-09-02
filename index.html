@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Colourful Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stopwatch">
+    <h1>Stopwatch</h1>
+    <div class="time" id="display">00 : 00 : 000</div>
+    <div class="buttons">
+      <button id="startBtn" class="btn start">Start</button>
+      <button id="pauseBtn" class="btn pause">Pause</button>
+      <button id="resetBtn" class="btn reset">Reset</button>
+    </div>
+
+    <div id="lapsContainer" class="laps" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
